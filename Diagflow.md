@@ -4,7 +4,7 @@ Dialogflow é uma plataforma para construir interfaces de conversação para apl
 
 # A plataforma
 
-A plataforma de desenvolvimento do Dialogflow é online e pode ser acessada através do site [Dilogflow](https://dialogflow.cloud.google.com.)
+A plataforma de desenvolvimento do Dialogflow é online e pode ser acessada através do site [Dialogflow](https://dialogflow.cloud.google.com.)
 
 # Funcionalidades
 
