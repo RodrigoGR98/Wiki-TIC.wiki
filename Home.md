@@ -1,1 +1,1 @@
-Welcome to the Wiki-TIC wiki!
+As páginas da Wiki se encontram no menu a direita.
